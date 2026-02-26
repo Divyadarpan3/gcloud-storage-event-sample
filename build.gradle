@@ -1,0 +1,31 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.example'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Cloud Run Functions (2nd gen) API
+    implementation 'com.google.cloud.functions:functions-framework-api:2.0.0'
+    
+    // JSON parsing
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    // Local development server (used by the runFunction task)
+    runtimeOnly 'com.google.cloud.functions.invoker:java-function-invoker:2.0.0'
+    
+    // For local testing
+    testImplementation 'com.google.cloud.functions:functions-framework-api:2.0.0'
+}
+
+// Optional: Task to run your function locally
+tasks.register("runFunction", JavaExec) {
+    main = 'com.google.cloud.functions.invoker.runner.Invoker'
+    classpath(configurations.runtimeClasspath + sourceSets.main.output)
+    args('--target', 'com.example.GcsTriggerFunction')
+}

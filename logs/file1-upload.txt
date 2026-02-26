@@ -1,0 +1,19 @@
+New file uploaded! Metadata: {
+  "kind": "storage#object",
+  "id": "divya-gcloud-test-2/bar/OFL.txt/1771523942962613",
+  "selfLink": "https://www.googleapis.com/storage/v1/b/divya-gcloud-test-2/o/bar%2FOFL.txt",
+  "name": "bar/OFL.txt",
+  "bucket": "divya-gcloud-test-2",
+  "generation": "1771523942962613",
+  "metageneration": "1",
+  "contentType": "text/plain",
+  "timeCreated": "2026-02-19T17:59:02.969Z",
+  "updated": "2026-02-19T17:59:02.969Z",
+  "storageClass": "STANDARD",
+  "timeStorageClassUpdated": "2026-02-19T17:59:02.969Z",
+  "size": "4482",
+  "md5Hash": "r579HtWSVGuUd3Y7AtaEwQ==",
+  "mediaLink": "https://storage.googleapis.com/download/storage/v1/b/divya-gcloud-test-2/o/bar%2FOFL.txt?generation=1771523942962613&alt=media",
+  "crc32c": "v6oFcA==",
+  "etag": "CLWr0/qQ5pIDEAE="
+}

@@ -5,3 +5,5 @@ build/
 .DS_Store
 .env*
 /.gradle/
+e2e/
+target/
